@@ -15,7 +15,7 @@
           period: "2024.04 ~ 2024.12",
           responsibility: "담당 범위 · Windows 클라이언트 프로그램 개발",
           stack: ["C#", "WinForms", "Serial", "UDP", "FEnet", "Packet Parsing"],
-          intro: "GNSS·소나·고도계·PLC 데이터를 수집·처리해 항법·운용 시스템으로 전달하는 Windows 데이터 통합 프로그램",
+          intro: "GNSS·소나·고도계·PLC 데이터를 수집·처리해 항법·운용 시스템으로 전달하는 Windows 데이터 통합 프로그램입니다.",
           imageMain: "assets/images/windows/datahub-main.png",
           imageConfig: "assets/images/windows/datahub-config.png",
           imageLogs: "assets/images/windows/datahub-logs.png",
@@ -44,7 +44,7 @@
           period: "2024.05 ~ 2024.12",
           responsibility: "담당 범위 · Windows 클라이언트 프로그램 개발",
           stack: ["C++", "MFC", "CUDA", "RTSP", "FFmpeg", "NVENC"],
-          intro: "측면 8대와 후방 1대, 총 9개 RTSP 영상을 실시간 표시하고 카메라별 제어와 H.264 녹화를 수행하는 Windows 프로그램",
+          intro: "측면 8대와 후방 1대, 총 9개 RTSP 영상을 실시간 표시하고 카메라별 제어와 H.264 녹화를 수행하는 Windows 프로그램입니다.",
           detailIntro: "ROV의 여러 카메라를 한 화면에서 운용하도록 만든 Windows 프로그램입니다.",
           imageMain: "assets/images/windows/camera-system.png",
           io: [
